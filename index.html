@@ -1982,7 +1982,9 @@
       <span class="dz-icon">+</span>
       <span class="dz-title">Clique para escolher o arquivo ou arraste aqui</span>
       <span class="dz-sub">PDF, OFX, CSV ou Excel (.xlsx) · extrato, fatura de cartão ou relatório de conta</span>
-      <input type="file" id="pdfFileInput" accept="application/pdf,.pdf,.ofx,.qfx,.csv,.txt,.xlsx,.xls">
+      <!-- Sem "accept": o tipo é descoberto pelo conteúdo. Com a lista de extensões, o iPhone/Mac deixava cinza
+           arquivos como "Nubank.ofx 2" (cópia baixada de novo) e OFX sem tipo conhecido, e não dava para escolher. -->
+      <input type="file" id="pdfFileInput">
     </label>
     <div class="import-or">ou cole o texto do extrato</div>
     <div class="paste-row">
